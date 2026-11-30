@@ -16,9 +16,9 @@ Ultimately, I believe technology is one of the most powerful tools for progress.
 
 ## **🛠️Technical Skills**
 
-**Programming Languages:** C, C++, Python, Java
-**Areas of Interest:** Software Development, Artificial Intelligence, Cybersecurity
-**Other Interests:** Technology History, Innovation, Problem Solving
+-**Programming Languages:** C, C++, Python, Java
+-**Areas of Interest:** Software Development, Artificial Intelligence, Cybersecurity
+-**Other Interests:** Technology History, Innovation, Problem Solving
 
 ## **🤝Let's Connect!**
 

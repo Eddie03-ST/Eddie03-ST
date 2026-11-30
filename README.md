@@ -1,4 +1,4 @@
-## <Hello, I'm Eddie!> 👋
+## Hello, I'm Eddie!👋
 
 Welcome to my GitHub! I'm a Computer Science student interested in software development, emerging technologies, and the ways innovation shapes society. I use this space to document my learning, showcase projects, and explore new ideas through programming.
 

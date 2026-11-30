@@ -2,7 +2,7 @@
 
 Welcome to my GitHub! I'm a Computer Science student interested in software development, emerging technologies, and the ways innovation shapes society. I use this space to document my learning, showcase projects, and explore new ideas through programming.
 
-**About Me**
+**🧑‍💻About Me**
 
 My interest in technology began when my uncle introduced me to my first laptop, an older ASUS running Windows 7. Growing up with little exposure to computers or the internet, I was fascinated by the possibilities that this new technology opened up. What started as simple curiosity quickly became a gateway to learning about the world around me. Through the internet, I explored history, music, culture, and the ways technological innovation has influenced society. This experience sparked a lasting interest in how technology connects people, expands knowledge, and drives progress.
 
@@ -14,12 +14,12 @@ Outside of Computer Science, I have a strong interest in history, particularly W
 
 Ultimately, I believe technology is one of the most powerful tools for progress. My goal is to continue growing as a software engineer, develop meaningful technology, and contribute to innovations that improve people's lives and help society move forward.
 
-**Technical Skills**
+**🛠️Technical Skills**
 **Programming Languages:** C, C++, Python, Java
 **Areas of Interest:** Software Development, Artificial Intelligence, Cybersecurity
 **Other Interests:** Technology History, Innovation, Problem Solving
 
-**Let's Connect!**
+**🤝Let's Connect!**
 
 I'm always interested in connecting with other students, developers, and technology enthusiasts.
 
